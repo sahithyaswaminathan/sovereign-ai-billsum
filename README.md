@@ -61,3 +61,10 @@ Start with `--limit 5` on the first run to smoke-test before spending on all 100
   output, latency, token usage, and cost per summary to `results/`.
 - `scripts/score.py` — ROUGE-1/2/L, output length, latency p50/p95, mean cost.
 - `prompts.py` — the one shared prompt template. Change it and every row reruns.
+
+## Status
+
+- Dec 23, 2026: eval set frozen — 100 bills from the BillSum test split, seed 42.
+  Median bill 9,275 chars, max 19,952 chars, median reference summary 156 words.
+  IDs and SHA-256 of the frozen file are in `data/eval_manifest.json`; the frozen
+  file itself stays local and is never trained on or used as few-shot examples.

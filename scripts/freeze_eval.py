@@ -5,6 +5,7 @@ Draws from the test split only, so nothing here can leak into LoRA training
 Refuses to overwrite an existing frozen set.
 """
 import argparse
+import hashlib
 import json
 import random
 import statistics
@@ -45,6 +46,8 @@ def main() -> None:
         "split": args.split,
         "seed": args.seed,
         "n": args.n,
+        "ids": idx,
+        "eval_file_sha256": hashlib.sha256(out.read_bytes()).hexdigest(),
         "bill_chars_median": int(statistics.median(len(r["text"]) for r in rows)),
         "bill_chars_max": max(len(r["text"]) for r in rows),
         "summary_words_median": int(statistics.median(len(r["summary"].split()) for r in rows)),
