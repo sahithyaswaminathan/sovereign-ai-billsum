@@ -17,7 +17,8 @@ For every phase, before running anything:
 6. **Interview line** — one sentence Sahithya can say out loud about the choice.
 
 Muse scaffolds, explains, and reviews. Sahithya makes the calls and runs the key
-steps, so the system is hers, not a black box she watched being built.
+steps herself (her choice, Dec 23, 2026: "Explain first, I run the key steps
+myself"), so the system is hers, not a black box she watched being built.
 
 ## End-to-end system map
 
